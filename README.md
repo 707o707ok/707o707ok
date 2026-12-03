@@ -20,6 +20,12 @@ I am interested in how data can help us understand human behaviour and improve p
 
 ### Portfolio
 
-**[Marketplace Data Pipeline](https://github.com/707o707ok/marketplace-data-pipeline)** — a new portfolio learning project using synthetic transactions: CSV validation, a SQLite data model, SQL metrics, and a generated report. The repository documents assumptions, limitations, and AI assistance.
+**[Marketplace Data Pipeline](https://github.com/707o707ok/marketplace-data-pipeline)** validates synthetic order CSVs and loads them into SQLite. The [sample report](https://github.com/707o707ok/marketplace-data-pipeline/blob/main/reports/report.md) shows monthly completed order value and explains which rows were rejected.
+
+**[Opinion Playground](https://github.com/707o707ok/opinion-playground)** explores how neighbours influence one another in a toy social network. In the [interactive model](https://707o707ok.github.io/opinion-playground/), you can change how far apart two opinions can be before the agents stop listening to each other.
+
+**[Experiment Reversal Lab](https://github.com/707o707ok/experiment-reversal-lab)** asks how an A/B variant can convert better on both mobile and desktop yet look worse overall. The [local demo](https://github.com/707o707ok/experiment-reversal-lab#run-locally) lets you adjust the traffic mix and compare both variants using the same device weights.
+
+All three repositories document AI assistance.
 
 I am developing this portfolio alongside my studies. Academic projects will be added with their original context and my specific contributions documented.
